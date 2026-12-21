@@ -1,9 +1,15 @@
 # go-connect
 
+<a name="v1.34.0"></a>
+## [v1.34.0] - 2026-12-21
+### New Features
+- exlude kube private ip from rate limiter
+
+
 <a name="v1.33.0"></a>
 ## [v1.33.0] - 2026-11-04
 ### Other Improvements
-- upgrade echo v4.16.3 & opentelemetry v1.47.0
+- upgrade echo v4.16.3 & opentelemetry v1.47.0 ([#57](https://github.com/kumparan/go-connect/issues/57))
 
 
 <a name="v1.32.1"></a>
@@ -345,7 +351,8 @@
 - init go-connect with http and redis connector ([#1](https://github.com/kumparan/go-connect/issues/1))
 
 
-[Unreleased]: https://github.com/kumparan/go-connect/compare/v1.33.0...HEAD
+[Unreleased]: https://github.com/kumparan/go-connect/compare/v1.34.0...HEAD
+[v1.34.0]: https://github.com/kumparan/go-connect/compare/v1.33.0...v1.34.0
 [v1.33.0]: https://github.com/kumparan/go-connect/compare/v1.32.1...v1.33.0
 [v1.32.1]: https://github.com/kumparan/go-connect/compare/v1.32.0...v1.32.1
 [v1.32.0]: https://github.com/kumparan/go-connect/compare/v1.31.0...v1.32.0
